@@ -1,0 +1,12 @@
+[submodule "art-director-upstream"]
+	path = third_party/upstream/art-director-skill
+	url = https://github.com/stefanoferrao/art-director-skill.git
+[submodule "markri1-skills"]
+	path = third_party/upstream/markri1-skills
+	url = https://github.com/markri1/skills.git
+[submodule "blender-skills"]
+	path = third_party/upstream/blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+[submodule "anthropic-skills"]
+	path = third_party/references/anthropic-skills
+	url = https://github.com/anthropics/skills.git

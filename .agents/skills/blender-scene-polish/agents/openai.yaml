@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 场景精修"
+  short_description: "检查和精修 Blender 场景，并核对最终渲染结果"
+  default_prompt: "使用 $blender-scene-polish 检查并精修此 Blender 场景，保留预期风格，并核对要求的渲染结果。"
